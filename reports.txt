@@ -1,0 +1,47 @@
+Time: 2025-06-04 16:37:53.698935
+User input: http://secure-login-bank.com/login.php?user=abc
+
+Model result: None
+User comment: the following site seems to be a scam yet im being asked saying its right 
+--------------------------------------------------
+Time: 2025-06-06 12:03:16.725409
+User input: Email: Click below to get unlimited Netflix for free for 6 months. No strings attached!
+
+
+
+
+
+Model result: None
+User comment: hi,the website seems to be working fine 
+--------------------------------------------------
+Time: 2025-06-11 09:27:21.956834
+User input: www.youtube.com
+
+Model result: None
+User comment: theres smthng wrong with the ui
+--------------------------------------------------
+Time: 2025-06-11 09:41:13.646949
+Time: 2025-06-11 09:41:18.120316
+Time: 2025-06-11 09:41:22.456156
+Time: 2025-06-11 09:41:45.378826
+Time: 2025-06-11 09:41:53.038888
+Time: 2025-06-11 09:42:28.912590
+User input: www.youtube.com
+Model result: None
+User comment: hi there a bug with the input box 
+--------------------------------------------------
+Time: 2025-06-11 09:50:23.310526
+Time: 2025-06-12 10:19:48.942842
+User input: amazon-login.suspicious.co
+Model result: None
+User comment: file is harmful to downlaod 
+--------------------------------------------------
+Time: 2025-06-12 17:55:26.702782
+User input: 
+
+
+www.meth0dist.co.login
+
+Model result: None
+User comment: idk
+--------------------------------------------------
